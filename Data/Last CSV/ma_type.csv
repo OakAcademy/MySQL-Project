@@ -1,0 +1,4 @@
+MA_TYPE_CODE,DESCRIPTION
+C,"Combined Statistical Area (CSA) type CFS Area"
+M,"Metropolitan Statistical Area (MSA) type CFS Area"
+R,"Remainder of State type CFS Area"
